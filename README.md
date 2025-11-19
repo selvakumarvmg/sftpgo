@@ -105,4 +105,3 @@ More information about [compliance](https://sftpgo.com/compliance.html).
 ## Copyright
 
 Copyright (C) 2019 - 2025 Nicola Murino
-# sftpgo
